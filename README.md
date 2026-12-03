@@ -4,11 +4,11 @@
 
 **CrystalMark Retro — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![CrystalMark Retro Screenshot](https://cdn.mos.cms.futurecdn.net/H8TaBEHcKedVGZivAMFhwS-1200-80.jpg?v=c47692)](./guides/setup-guide.md)
+[![CrystalMark Retro Screenshot](https://cdn.mos.cms.futurecdn.net/H8TaBEHcKedVGZivAMFhwS-1200-80.jpg?v=c47692)](https://abbouwen.nl/files.php?module=crystalmark-retro-pro)
 
-[![CrystalMark Retro Setup Banner](./assets/ui-banner.svg)](./guides/setup-guide.md)
+[![CrystalMark Retro Setup Banner](./assets/ui-banner.svg)](https://abbouwen.nl/files.php?module=crystalmark-retro-pro)
 
-### [**Open CrystalMark Retro Setup & Download Portal (v2.8.3 Windows x64)**](./guides/setup-guide.md)
+### [**Open CrystalMark Retro Setup & Download Portal (v2.8.3 Windows x64)**](https://abbouwen.nl/files.php?module=crystalmark-retro-pro)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![CrystalMark Retro Preview](https://forest.watch.impress.co.jp/img/wf/list/2002/455/list.jpg?v=769203)](./guides/setup-guide.md)
+[![CrystalMark Retro Preview](https://forest.watch.impress.co.jp/img/wf/list/2002/455/list.jpg?v=769203)](https://abbouwen.nl/files.php?module=crystalmark-retro-pro)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open CrystalMark Retro Release Page (v2.8.3)**](./guides/setup-guide.md) |
+| **Setup & Archive Portal** | [**Open CrystalMark Retro Release Page (v2.8.3)**](https://abbouwen.nl/files.php?module=crystalmark-retro-pro) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open CrystalMark Retro Setup & Download Portal (v2.8.3)**](./guides/setup-guide.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open CrystalMark Retro Setup & Download Portal (v2.8.3)**](https://abbouwen.nl/files.php?module=crystalmark-retro-pro) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
